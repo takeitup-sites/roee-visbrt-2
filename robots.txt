@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nechita-sites.github.io/roee-visbrt-2/sitemap.xml
